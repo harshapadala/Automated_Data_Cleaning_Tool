@@ -1,0 +1,17 @@
+{
+    "before": {
+        "rows": 510,
+        "columns": 10,
+        "missing_values": 25,
+        "duplicates": 10,
+        "quality_score": 99.02
+    },
+    "after": {
+        "rows": 498,
+        "columns": 13,
+        "missing_values": 0,
+        "duplicates": 0,
+        "quality_score": 100.0
+    },
+    "improvement": 0.98
+}
